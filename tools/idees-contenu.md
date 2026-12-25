@@ -43,7 +43,7 @@ Légende colonne « Format » : **B** = article de blog, **C** = carrousel, **O*
 | Actu | Chambres d'hôtes : fin de l'exonération 760 € au 31 déc. 2026 | B + C | que faire au 1er janvier |
 | Actu | Taxe d'habitation : votre commune peut vous exonérer | B + C | loi de finances 2026 : exonération possible partout sur vote local ; gîtes ruraux exclus de plein droit ; fournir un modèle de courrier à la mairie (très partageable) |
 | Actu | Copropriété : interdiction des meublés aux deux tiers | B | vérifier le règlement avant d'investir |
-| Actu | DPE : le calendrier qui va sortir des gîtes du marché | B + C | déjà dans le Stock (« DPE et meublés de tourisme ») |
+| Actu | DPE : le calendrier qui va sortir des gîtes du marché | B + C | fait : carrousel du 28 déc. 2026 (`dpe-meubles-tourisme-2026-12/`) |
 
 ## 3. Études et analyses à partir de l'open data
 
